@@ -2,7 +2,7 @@
   "name": "magical-mixing-mcp",
   "version": "1.0.1",
   "mcpName": "io.github.matiasbarrios/magical-mixing-mcp",
-  "description": "An MCP server that lets an AI agent set up Behringer and Midas digital mixers before the show, built on magical-mixers.",
+  "description": "MCP server for Behringer X32 and X Air (XR18, XR16, XR12) and Midas M32 and M Air mixers: an AI agent sets up the desk before the show. Built on magical-mixers.",
   "type": "module",
   "main": "./src/index.js",
   "files": [
@@ -24,13 +24,25 @@
   },
   "keywords": [
     "mcp",
-    "digital",
-    "mixers",
+    "mcp-server",
+    "model-context-protocol",
     "behringer",
     "midas",
-    "x-air",
     "x32",
-    "osc"
+    "m32",
+    "x-air",
+    "xair",
+    "xr18",
+    "xr16",
+    "xr12",
+    "x18",
+    "mr18",
+    "digital",
+    "mixers",
+    "osc",
+    "claude",
+    "ai-agent",
+    "live-sound"
   ],
   "author": {
     "name": "Matías Barrios",

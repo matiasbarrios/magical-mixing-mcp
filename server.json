@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.matiasbarrios/magical-mixing-mcp",
-  "description": "Lets an AI agent set up Behringer and Midas digital mixers before the show",
+  "description": "MCP server for Behringer X32, X Air and Midas M32, M Air mixers: sets up the desk before the show",
   "repository": {
     "url": "https://github.com/matiasbarrios/magical-mixing-mcp",
     "source": "github"

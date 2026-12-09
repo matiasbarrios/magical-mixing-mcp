@@ -3,7 +3,7 @@
   "name": "magical-mixing-mcp",
   "display_name": "Magical Mixing",
   "version": "1.0.1",
-  "description": "Sets up Behringer and Midas digital mixers before the show, from a rider or your instructions, and saves the result as a scene on the desk.",
+  "description": "Sets up Behringer X32 and X Air and Midas M32 and M Air digital mixers before the show, from a rider or your instructions, and saves the result as a scene on the desk.",
   "long_description": "Connects to an X Air, M Air, X32 or M32 desk on your local network. The agent names and colors channels, patches sources, sets gain, phantom power, low cut, dynamics, equalizer, sends, FX and outputs, checks where each signal goes, and saves it all as a scene on the desk. It always shows what it will change before writing, and asks before writing over, loading or erasing anything stored on the desk.",
   "author": {
     "name": "Matías Barrios",
@@ -20,8 +20,10 @@
     "audio",
     "behringer",
     "midas",
-    "x-air",
     "x32",
+    "m32",
+    "x-air",
+    "xr18",
     "osc",
     "live sound"
   ],
