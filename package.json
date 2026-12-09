@@ -5,7 +5,8 @@
   "type": "module",
   "main": "./src/index.js",
   "files": [
-    "src/"
+    "src/",
+    "NOTICE"
   ],
   "bin": {
     "magical-mixing-mcp": "src/index.js"
