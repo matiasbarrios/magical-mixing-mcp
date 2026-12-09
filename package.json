@@ -1,0 +1,54 @@
+{
+  "name": "magical-mixing-mcp",
+  "version": "1.0.0",
+  "description": "An MCP server that lets an AI agent set up Behringer and Midas digital mixers before the show, built on magical-mixers.",
+  "type": "module",
+  "main": "./src/index.js",
+  "files": [
+    "src/"
+  ],
+  "bin": {
+    "magical-mixing-mcp": "src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "x18": "x18-mixer",
+    "x32": "x32-mixer",
+    "lint": "eslint .",
+    "bundle": "node scripts/bundle.js"
+  },
+  "keywords": [
+    "mcp",
+    "digital",
+    "mixers",
+    "behringer",
+    "midas",
+    "x-air",
+    "x32",
+    "osc"
+  ],
+  "author": {
+    "name": "Matías Barrios",
+    "email": "matias@magicalmixingconsole.com"
+  },
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/matiasbarrios/magical-mixing-mcp/issues"
+  },
+  "homepage": "https://github.com/matiasbarrios/magical-mixing-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "magical-mixers": "^2.1.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@anthropic-ai/mcpb": "^2.1.2",
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "eslint-plugin-import": "^2.32.0",
+    "globals": "^16.5.0"
+  }
+}

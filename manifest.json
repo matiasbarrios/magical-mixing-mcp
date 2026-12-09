@@ -1,0 +1,160 @@
+{
+  "manifest_version": "0.3",
+  "name": "magical-mixing-mcp",
+  "display_name": "Magical Mixing",
+  "version": "1.0.0",
+  "description": "Sets up Behringer and Midas digital mixers before the show, from a rider or your instructions, and saves the result as a scene on the desk.",
+  "long_description": "Connects to an X Air, M Air, X32 or M32 desk on your local network. The agent names and colors channels, patches sources, sets gain, phantom power, low cut, dynamics, equalizer, sends, FX and outputs, checks where each signal goes, and saves it all as a scene on the desk. It always shows what it will change before writing, and asks before writing over, loading or erasing anything stored on the desk.",
+  "author": {
+    "name": "Matías Barrios",
+    "url": "https://github.com/matiasbarrios"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matiasbarrios/magical-mixing-mcp"
+  },
+  "homepage": "https://github.com/matiasbarrios/magical-mixing-mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mixer",
+    "audio",
+    "behringer",
+    "midas",
+    "x-air",
+    "x32",
+    "osc",
+    "live sound"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "src/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/src/index.js"
+      ],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "desks_search",
+      "description": "Search for desks"
+    },
+    {
+      "name": "desk_connect",
+      "description": "Connect to a desk"
+    },
+    {
+      "name": "desk_describe",
+      "description": "Describe the desk"
+    },
+    {
+      "name": "parameters_list",
+      "description": "List what can be written"
+    },
+    {
+      "name": "values_get",
+      "description": "Read values"
+    },
+    {
+      "name": "setup_preview",
+      "description": "Preview a setup"
+    },
+    {
+      "name": "setup_apply",
+      "description": "Apply a setup"
+    },
+    {
+      "name": "desk_snapshot",
+      "description": "Take a snapshot of the desk"
+    },
+    {
+      "name": "desk_compare",
+      "description": "Compare the desk with a snapshot"
+    },
+    {
+      "name": "bus_get",
+      "description": "Read a bus"
+    },
+    {
+      "name": "signal_trace",
+      "description": "Trace where a bus's signal goes"
+    },
+    {
+      "name": "fx_get",
+      "description": "Read an FX"
+    },
+    {
+      "name": "scene_save",
+      "description": "Save a scene on the desk"
+    },
+    {
+      "name": "scene_load",
+      "description": "Load a scene from the desk"
+    },
+    {
+      "name": "scene_erase",
+      "description": "Erase a scene from the desk"
+    },
+    {
+      "name": "scene_scope",
+      "description": "Read what a scene covers"
+    },
+    {
+      "name": "snippet_save",
+      "description": "Save a snippet on the desk"
+    },
+    {
+      "name": "snippet_load",
+      "description": "Load a snippet from the desk"
+    },
+    {
+      "name": "snippet_erase",
+      "description": "Erase a snippet from the desk"
+    },
+    {
+      "name": "snippet_scope",
+      "description": "Read what a snippet covers"
+    },
+    {
+      "name": "show_get",
+      "description": "Read the show"
+    },
+    {
+      "name": "show_cue",
+      "description": "Fire a cue of the show"
+    },
+    {
+      "name": "configuration_get",
+      "description": "Read the desk configuration"
+    },
+    {
+      "name": "configuration_reset",
+      "description": "Reset the desk configuration"
+    },
+    {
+      "name": "patchbay_get",
+      "description": "Read the patchbay"
+    },
+    {
+      "name": "talkback_get",
+      "description": "Read the talkback"
+    },
+    {
+      "name": "automix_get",
+      "description": "Read the automix"
+    }
+  ],
+  "prompts_generated": true,
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
